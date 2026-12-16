@@ -1,0 +1,12 @@
+import numpy as np
+arr=np.array([10,20,30,40,50])
+r=np.max(arr)-np.min(arr)
+variance=np.var(arr)
+sd=np.std(arr)
+sample_variance=np.var(arr,ddof=1)
+sample_sd=np.var(arr,ddof=1)
+print("Range =", r)
+print("Population Variance =", variance)
+print("Population Standard Deviation =", sd)
+print("Sample Variance =", sample_variance)
+print("Sample Standard Deviation =", sample_sd)
